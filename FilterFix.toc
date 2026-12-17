@@ -1,0 +1,5 @@
+## Interface: 120107
+## Title: Filter Fix
+## IconTexture: Interface\AddOns\FilterFix\FilterFix.png
+
+FilterFix.lua
