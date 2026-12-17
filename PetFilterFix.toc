@@ -1,3 +1,0 @@
-## Interface: 120000
-## Title: PetFilterFix
-PetFilterFix.lua
